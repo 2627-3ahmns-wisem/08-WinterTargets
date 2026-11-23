@@ -4,10 +4,15 @@ using UnityEngine.UI;
 public class GameManager : MonoBehaviour
 {
     public GameObject target;
+    public GameObject targetSnow;
+    public GameObject targetIce;
+    public GameObject targetPresent;
     public GameObject parentOfTargets;
     public GameObject winSprite;
     public Text scoreText;
-    
+    public int scoreAmount;
+    public int randomTarget;
+
     private int score = 0;
     private bool win = false;
 
@@ -38,22 +43,45 @@ public class GameManager : MonoBehaviour
     {
         float randomX = Random.Range(-365f, 365f);
         float randomY = Random.Range(-202f,202f);
+        randomTarget = Random.Range(0, 4);
 
         Vector2 random2DPosition = new Vector2(randomX, randomY);
 
-        GameObject newTarget = Instantiate(target, parentOfTargets.transform);
-        newTarget.transform.localPosition = random2DPosition;
+        if(randomTarget == 0)
+        {
+            GameObject newTarget = Instantiate(targetIce, parentOfTargets.transform);
+            newTarget.transform.localPosition = random2DPosition;
+        }
+
+        if(randomTarget == 1)
+        {
+            GameObject newTarget = Instantiate(target, parentOfTargets.transform);
+            newTarget.transform.localPosition = random2DPosition;
+        }
+
+        if(randomTarget == 2)
+        {
+            GameObject newTarget = Instantiate(targetSnow, parentOfTargets.transform);
+            newTarget.transform.localPosition = random2DPosition;
+        }
+
+        if(randomTarget == 3)
+        {
+            GameObject newTarget = Instantiate(targetPresent, parentOfTargets.transform);
+            newTarget.transform.localPosition = random2DPosition;
+        }
+        
     }
 
     //is called in the class Target
     public void IncrementScore()
     {
-        score++;
+        score = score + scoreAmount;
         print(score);
 
         scoreText.text = score.ToString();
 
-        if (score >= 10)
+        if (score >= 50)
         {
             win = true;
             winSprite.SetActive(true);
