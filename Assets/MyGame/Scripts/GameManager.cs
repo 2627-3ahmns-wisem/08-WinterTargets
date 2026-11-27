@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -41,31 +42,31 @@ public class GameManager : MonoBehaviour
     //of the GameObject ParentTargets. In this case transform.localPosition instead of transform.position is important!!
     private void Spawn()
     {
-        float randomX = Random.Range(-365f, 365f);
-        float randomY = Random.Range(-202f,202f);
-        randomTarget = Random.Range(0, 4);
+        float randomX = UnityEngine.Random.Range(-365f, 365f);
+        float randomY = UnityEngine.Random.Range(-202f,202f);
+        randomTarget = UnityEngine.Random.Range(1, 100);
 
         Vector2 random2DPosition = new Vector2(randomX, randomY);
 
-        if(randomTarget == 0)
+        if(randomTarget <= 10)
         {
             GameObject newTarget = Instantiate(targetIce, parentOfTargets.transform);
             newTarget.transform.localPosition = random2DPosition;
         }
 
-        if(randomTarget == 1)
+        if(randomTarget >= 11 && randomTarget <= 60)
         {
             GameObject newTarget = Instantiate(target, parentOfTargets.transform);
             newTarget.transform.localPosition = random2DPosition;
         }
 
-        if(randomTarget == 2)
+        if(randomTarget >= 61 && randomTarget <= 90)
         {
             GameObject newTarget = Instantiate(targetSnow, parentOfTargets.transform);
             newTarget.transform.localPosition = random2DPosition;
         }
 
-        if(randomTarget == 3)
+        if(randomTarget <= 100 && randomTarget >= 91)
         {
             GameObject newTarget = Instantiate(targetPresent, parentOfTargets.transform);
             newTarget.transform.localPosition = random2DPosition;

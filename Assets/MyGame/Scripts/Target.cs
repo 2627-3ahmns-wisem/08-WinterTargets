@@ -9,7 +9,7 @@ public class Target : MonoBehaviour
     {
         //create a reference to the GameManager script
         gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
-        Destroy(gameObject, 2f);
+        Destroy(gameObject, 3f);
     }
 
     private void OnMouseDown()
