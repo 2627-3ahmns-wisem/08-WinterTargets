@@ -11,11 +11,13 @@ public class GameManager : MonoBehaviour
     public GameObject parentOfTargets;
     public GameObject winSprite;
     public Text scoreText;
+    public Text timeText;
     public int scoreAmount;
     public int randomTarget;
 
     private int score = 0;
     private bool win = false;
+    [SerializeField]private float timeCountDown;
 
     private void Start()
     {
@@ -34,6 +36,20 @@ public class GameManager : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             gameObject.GetComponent<AudioSource>().Play();
+        }
+
+        
+        if (timeCountDown <= 0)
+        {
+            win = true;
+            winSprite.SetActive(true);
+    
+        }
+        else
+        {
+            timeCountDown -= Time.deltaTime;
+
+            timeText.text = timeCountDown.ToString("Time Left:  0s");
         }
     }
 
@@ -77,15 +93,13 @@ public class GameManager : MonoBehaviour
     //is called in the class Target
     public void IncrementScore()
     {
+        if(timeCountDown <= 0)
+        {
+            scoreAmount = 0;
+        }
         score = score + scoreAmount;
         print(score);
 
         scoreText.text = score.ToString();
-
-        if (score >= 50)
-        {
-            win = true;
-            winSprite.SetActive(true);
-        }
     }
 }
