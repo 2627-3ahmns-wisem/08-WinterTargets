@@ -629,7 +629,7 @@ MonoBehaviour:
     m_MaxSize: 151
     m_Alignment: 5
     m_AlignByGeometry: 0
-    m_RichText: 1
+    m_RichText: 0
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
@@ -802,7 +802,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a509cdfb2f2922741a2fb553fa9bd221, type: 3}
+  m_Sprite: {fileID: 8957324059118975939, guid: b3c16e8b81c09b4459f2bd07c755d585, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -860,6 +860,7 @@ MonoBehaviour:
   timeText: {fileID: 909644129}
   scoreAmount: 0
   randomTarget: 0
+  timeCountDown: 60
 --- !u!4 &1945834112
 Transform:
   m_ObjectHideFlags: 0
@@ -886,7 +887,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ac1f38d6b28cb4e4f92304f8f70a6c35, type: 3}
+  m_Resource: {fileID: 8300000, guid: 69b925a3d4b552b4cbbe657f131e6e19, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

@@ -107,6 +107,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Target
   gameManager: {fileID: 0}
   pointValue: -10
+  explosionSprite: {fileID: 5897210724511860246, guid: ece7e25f0bd72564f911566c3f27d27d, type: 3}
 --- !u!61 &8791361498990957432
 BoxCollider2D:
   m_ObjectHideFlags: 0

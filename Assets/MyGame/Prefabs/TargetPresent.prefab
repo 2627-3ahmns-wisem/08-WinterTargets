@@ -153,3 +153,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Target
   gameManager: {fileID: 0}
   pointValue: 20
+  explosionSprite: {fileID: 5897210724511860246, guid: ece7e25f0bd72564f911566c3f27d27d, type: 3}
