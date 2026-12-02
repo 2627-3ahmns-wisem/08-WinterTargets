@@ -14,6 +14,8 @@ public class GameManager : MonoBehaviour
     public Text timeText;
     public int scoreAmount;
     public int randomTarget;
+    public GameObject boss;
+    private int bossNum;
 
     private int score = 0;
     private bool win = false;
@@ -22,6 +24,7 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         InvokeRepeating("Spawn",1f,1f);
+        bossNum = 0;
     }
 
     private void Update()
@@ -50,6 +53,16 @@ public class GameManager : MonoBehaviour
             timeCountDown -= Time.deltaTime;
 
             timeText.text = timeCountDown.ToString("Time Left:  0s");
+        }
+
+        if(score >= 50 && bossNum == 0)
+        {
+            float randomX = UnityEngine.Random.Range(-365f, 365f);
+            float randomY = UnityEngine.Random.Range(-202f,202f);
+            Vector3 random3DPosition = new Vector3(randomX, randomY,-1);
+            GameObject newTarget = Instantiate(boss, parentOfTargets.transform);
+            newTarget.transform.localPosition = random3DPosition;
+            bossNum = 1;
         }
     }
 

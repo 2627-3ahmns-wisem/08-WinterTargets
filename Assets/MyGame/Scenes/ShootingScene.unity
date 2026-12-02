@@ -860,6 +860,7 @@ MonoBehaviour:
   timeText: {fileID: 909644129}
   scoreAmount: 0
   randomTarget: 0
+  boss: {fileID: 6835217794289817240, guid: 58fab3520cab8854494ed057f28b7961, type: 3}
   timeCountDown: 60
 --- !u!4 &1945834112
 Transform:
