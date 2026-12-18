@@ -23,7 +23,7 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        InvokeRepeating("Spawn",1f,1f);
+        InvokeRepeating("Spawn",0.5f,0.5f);
         bossNum = 0;
     }
 

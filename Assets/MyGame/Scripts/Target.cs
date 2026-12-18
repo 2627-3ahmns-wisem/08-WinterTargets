@@ -28,7 +28,7 @@ public class Target : MonoBehaviour
         float randomX = gameObject.transform.position.x;
         float randomY = gameObject.transform.position.y;
 
-        rb.linearVelocity = new Vector2(randomX, randomY);
+        //rb.linearVelocity = new Vector2(randomX, randomY);
     }
 
 
@@ -36,8 +36,7 @@ public class Target : MonoBehaviour
     {
         float randomX = gameObject.transform.position.x;
         float randomY = gameObject.transform.position.y;
-        rb.linearVelocity = new Vector2(0, 0);
-        rb.linearVelocity = new Vector2(randomX, randomY);
+        //rb.linearVelocity = new Vector2(randomX, randomY);
         Debug.Log("afuiafuibayiv");
     }
 
